@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101d35">
+  <title>CBSE Class 10 Sample Papers 2026–27</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      color: #f7faff;
+      background: linear-gradient(145deg, #0b1427, #142b4b 60%, #0c1a30);
+      min-height: 100vh;
+    }
+    .container { width: min(960px, 100%); margin: auto; padding: 22px 16px 36px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; }
+    .brand h1 { margin: 0; font-size: clamp(23px, 5vw, 34px); letter-spacing: .4px; }
+    .brand p { margin: 7px 0 0; color: #b9cce7; font-size: 12px; letter-spacing: 1.4px; }
+    .cap { font-size: 38px; }
+    .welcome {
+      padding: 22px; border-radius: 18px; margin-bottom: 20px;
+      background: linear-gradient(120deg, #1d3b63, #234c78);
+      border: 1px solid rgba(255,255,255,.09);
+    }
+    .welcome h2 { margin: 0 0 7px; font-size: 22px; }
+    .welcome p { margin: 0; color: #d1e0f4; line-height: 1.5; }
+    .ad-wrap {
+      min-height: 90px; display: flex; justify-content: center; align-items: center;
+      overflow: hidden; text-align: center; margin: 18px 0 24px; padding: 10px;
+      border: 1px dashed #7892b5; border-radius: 12px;
+      background: rgba(255,255,255,.045);
+    }
+    .ad-wrap iframe { max-width: 100%; border: 0; }
+    .section-title { margin: 26px 0 14px; font-size: 17px; letter-spacing: .5px; }
+    .subjects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .subject {
+      display: block; min-height: 145px; padding: 20px; border-radius: 16px;
+      color: white; text-decoration: none; border: 1px solid rgba(255,255,255,.12);
+      box-shadow: 0 8px 22px rgba(0,0,0,.16); transition: transform .18s, filter .18s;
+    }
+    .subject:hover, .subject:focus-visible { transform: translateY(-3px); filter: brightness(1.12); outline: 2px solid #d8e8ff; outline-offset: 2px; }
+    .subject .emoji { display: block; font-size: 34px; margin-bottom: 13px; }
+    .subject h3 { margin: 0 0 8px; font-size: 17px; }
+    .subject span:last-child { color: #dce9f8; font-size: 12px; }
+    .math-standard { background: linear-gradient(135deg, #244b85, #19345d); }
+    .math-basic { background: linear-gradient(135deg, #315d70, #1b3f51); }
+    .science { background: linear-gradient(135deg, #17634f, #104638); }
+    .sst { background: linear-gradient(135deg, #79502b, #57371e); }
+    footer { text-align: center; color: #9fb4d1; font-size: 12px; margin-top: 28px; }
+    @media (max-width: 420px) {
+      .container { padding: 18px 13px 28px; }
+      .subject { padding: 16px; min-height: 132px; }
+      .subject h3 { font-size: 15px; }
+      .welcome { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="brand">
+        <h1>CBSE STUDY HUB</h1>
+        <p>CLASS X • SESSION 2026–27</p>
+      </div>
+      <div class="cap" aria-hidden="true">🎓</div>
+    </header>
+
+    <section class="welcome">
+      <h2>Welcome, Students! 👋</h2>
+      <p>Choose your subject and open its CBSE Class 10 sample paper.</p>
+    </section>
+
+    <!-- BANNER AD: 468x60. It is centered and kept outside the subject buttons. -->
+    <div class="ad-wrap">
+      <script>
+        atOptions = {
+          'key' : '4641ef745c1eced3671e51924185fae3',
+          'format' : 'iframe',
+          'height' : 60,
+          'width' : 468,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://bicea.org/22/4641ef745c1eced3671e51924185fae3"></script>
+    </div>
+
+    <h2 class="section-title">SELECT YOUR SUBJECT</h2>
+    <section class="subjects">
+      <!-- Change href if you rename the corresponding subject HTML file. -->
+      <a class="subject math-standard" href="maths-standard.html">
+        <span class="emoji">📐</span>
+        <h3>Maths Standard</h3>
+        <span>Open Sample Paper →</span>
+      </a>
+
+      <a class="subject math-basic" href="maths-basic.html">
+        <span class="emoji">📏</span>
+        <h3>Maths Basic</h3>
+        <span>Open Sample Paper →</span>
+      </a>
+
+      <a class="subject science" href="science.html">
+        <span class="emoji">🔬</span>
+        <h3>Science</h3>
+        <span>Open Sample Paper →</span>
+      </a>
+
+      <a class="subject sst" href="social-science.html">
+        <span class="emoji">🌍</span>
+        <h3>Social Science</h3>
+        <span>Open Sample Paper →</span>
+      </a>
+    </section>
+
+    <footer>© 2026–27 CBSE Class 10 Study Hub</footer>
+  </main>
+
+  <!-- SOCIAL BAR AD: loaded once globally; it does not cover the subject cards intentionally. -->
+  <script data-cfasync="false" src="https://bicea.org/14/c44aaf0c1f33167f8b2dd8f6c01aa1dc"></script>
+</body>
+</html>
